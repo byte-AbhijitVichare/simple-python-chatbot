@@ -1,0 +1,33 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["hello", "hi", "hey", "good morning", "hii", "heyy"],
+      "responses": ["Hello!", "Hi, how can I help you?", "Hey there!"]
+    },
+
+    {
+      "tag": "goodbye",
+      "patterns": ["bye", "goodbye", "see you", "exit"],
+      "responses": ["Goodbye!", "See you later!", "Take care!"]
+    },
+
+    {
+      "tag": "thanks",
+      "patterns": ["thanks", "thank you", "thank u", "thx"],
+      "responses": ["You're welcome!", "No problem!", "Glad to help!"]
+    },
+
+    {
+      "tag": "identity",
+      "patterns": ["who are you", "what are you", "can you tell me who you are"],
+      "responses": ["I am a simple Python chatbot.", "I'm a chatbot created for learning."]
+    },
+
+    {
+      "tag": "name",
+      "patterns": ["what is your name", "tell me your name", "your name"],
+      "responses": ["I am a Python chatbot.", "You can call me ChatBot."]
+    }
+  ]
+}
